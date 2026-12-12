@@ -61,7 +61,7 @@
         <qits.pact-consumer.version>2026.1205.2328</qits.pact-consumer.version>
         <!-- The providers this service is a consumer of (qits-2714): their golden masters, which
              contracts/consumer/ writes this service's pacts from. -->
-        <qits.maintenance-golden-masters.version>2026.1211.133624</qits.maintenance-golden-masters.version>
+        <qits.maintenance-golden-masters.version>2026.1212.92420</qits.maintenance-golden-masters.version>
         <qits.projects-golden-masters.version>2026.1209.200940</qits.projects-golden-masters.version>
         <qits.maven.repository.url>https://registry.qits.wohlben.eu/artifacts/maven/maven</qits.maven.repository.url>
         <!-- Real PostgreSQL binaries as a maven dependency, spawned by the suite: a clone tests
@@ -75,7 +75,7 @@
              that takes over the private edge's credential checks. Off until the deployer hands
              over the certificate (tls: wildcard), decided at run time. -->
         <qits.ingress-core.version>2026.1209.170101</qits.ingress-core.version>
-        <qits.idp-golden-masters.version>2026.1209.123506</qits.idp-golden-masters.version>
+        <qits.idp-golden-masters.version>2026.1211.202737</qits.idp-golden-masters.version>
         <!-- qits-certificates-client (qits-3258): the public certificate held in memory, fetched
              from qits-certificates and served per handshake, so a new one needs no restart. Test
              scope: qits-certificates' golden masters, which its consumer pact is built from. -->
