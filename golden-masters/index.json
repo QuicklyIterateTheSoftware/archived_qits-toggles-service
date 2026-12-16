@@ -1,6 +1,7 @@
 {
   "formatVersion": 1,
   "provider": "qits-toggles",
+  "publishesRecorded": true,
   "states": [
     {
       "name": "a toggle has an open removal ticket, asked by an admin",

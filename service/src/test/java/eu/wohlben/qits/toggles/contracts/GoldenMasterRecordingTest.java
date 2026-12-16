@@ -43,6 +43,13 @@ import org.junit.jupiter.api.Test;
  *
  * <p>It <b>compares by default</b> and fails with a unified diff per differing file, including a
  * committed {@code .json} no interaction produces any more; {@code -Dgolden.update=true} rewrites.
+ *
+ * <p><b>The index says the events are recorded, and none are</b> (qits-3410): {@code
+ * "publishesRecorded": true} at the top tells a userflow trace that an operation without a {@code
+ * "publishes"} list published nothing, rather than leaving it to report "not recorded".
+ * qits-toggles has no event bus at all — {@code qits-eventstream} is not on its classpath — so no
+ * operation can publish and no list is ever written. A toggles service that starts publishing wires
+ * the kit's {@code PublishedEvents} here, as qits-deployments-service does.
  */
 @QuarkusTest
 class GoldenMasterRecordingTest {
@@ -251,6 +258,7 @@ class GoldenMasterRecordingTest {
     ObjectNode index = JsonNodeFactory.instance.objectNode();
     index.put("formatVersion", FORMAT_VERSION);
     index.put("provider", PROVIDER);
+    index.put("publishesRecorded", true);
     ArrayNode stateArray = index.putArray("states");
     indexStates.forEach(
         (slug, state) -> {
