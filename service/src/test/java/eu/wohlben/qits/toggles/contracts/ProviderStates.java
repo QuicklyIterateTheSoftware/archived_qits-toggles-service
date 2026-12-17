@@ -80,6 +80,8 @@ public class ProviderStates {
    */
   public static final String TOGGLE_TOGGLES_SMOKE_IS_DECLARED = "toggle toggles-smoke is declared";
 
+  public static final String TOGGLE_MAINTENANCE_GO_IS_DECLARED = "toggle maintenance-go is declared";
+
   /** The evaluation's refusal: a slug nothing declares, asked by a service's own client. */
   public static final String A_TOGGLE_SLUG_IS_NOT_DECLARED = "a toggle slug is not declared";
 

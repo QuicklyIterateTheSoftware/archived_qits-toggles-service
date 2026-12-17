@@ -24,4 +24,17 @@ public class Declared {
               "Smoke toggle of qits-toggles itself: proves evaluation and, since no pact uses it,"
                   + " retirement live.")
           .defaultValue(false);
+
+  /**
+   * Cutover toggle for qits-maintenance-goservice (qits-4039): when true, requests are served
+   * natively by the Go service; when false, requests proxy transparently to legacy Java
+   * qits-maintenance.
+   */
+  @Produces
+  static final Toggle MAINTENANCE_GO =
+      Toggle.bool("maintenance-go")
+          .description(
+              "Routes qits-maintenance requests to qits-maintenance-goservice instead of proxying"
+                  + " to legacy Java qits-maintenance (qits-4039).")
+          .defaultValue(false);
 }
