@@ -4,23 +4,18 @@
   "used": [],
   "filed": [
     {
-      "slug": "maintenance-go",
+      "slug": "observability-go",
       "ticket": "qits-100",
       "unusedSince": "2026-01-01T00:00:00Z"
     },
     {
-      "slug": "observability-go",
+      "slug": "system-go",
       "ticket": "qits-101",
       "unusedSince": "2026-01-01T00:00:00Z"
     },
     {
-      "slug": "system-go",
-      "ticket": "qits-102",
-      "unusedSince": "2026-01-01T00:00:00Z"
-    },
-    {
       "slug": "toggles-smoke",
-      "ticket": "qits-103",
+      "ticket": "qits-102",
       "unusedSince": "2026-01-01T00:00:00Z"
     }
   ],

@@ -365,33 +365,6 @@
       ]
     },
     {
-      "name": "toggle maintenance-go is declared",
-      "slug": "toggle-maintenance-go-is-declared",
-      "params": {
-        "authorization": "Bearer contract-qits-consumer",
-        "slug": "maintenance-go"
-      },
-      "dependsOn": [],
-      "operations": [
-        {
-          "operationId": "getToggleBoolean",
-          "method": "GET",
-          "path": "/toggles/api/toggle/{slug}/boolean",
-          "headers": {
-            "Authorization": "{authorization}"
-          },
-          "status": 200,
-          "file": "toggle-maintenance-go-is-declared/getToggleBoolean.json",
-          "frozen": {
-            "ids": [],
-            "instants": [],
-            "strings": [],
-            "listFilteredTo": null
-          }
-        }
-      ]
-    },
-    {
       "name": "toggle observability-go is declared",
       "slug": "toggle-observability-go-is-declared",
       "params": {

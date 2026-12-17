@@ -26,19 +26,6 @@ public class Declared {
           .defaultValue(false);
 
   /**
-   * Cutover toggle for qits-maintenance-goservice (qits-4039): when true, requests are served
-   * natively by the Go service; when false, requests proxy transparently to legacy Java
-   * qits-maintenance.
-   */
-  @Produces
-  static final Toggle MAINTENANCE_GO =
-      Toggle.bool("maintenance-go")
-          .description(
-              "Routes qits-maintenance requests to qits-maintenance-goservice instead of proxying"
-                  + " to legacy Java qits-maintenance (qits-4039).")
-          .defaultValue(false);
-
-  /**
    * Cutover toggle for qits-system-goservice (qits-4040): when true, requests are served natively
    * by the Go service; when false, requests proxy transparently to legacy Java qits-system.
    */
