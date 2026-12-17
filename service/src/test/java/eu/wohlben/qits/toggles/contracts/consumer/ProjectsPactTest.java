@@ -14,7 +14,7 @@ import java.util.Optional;
 import org.junit.jupiter.api.Test;
 
 /**
- * <b>What this service asks qits-projects-service</b> (qits-2714): the retirement run's removal
+ * <b>What this service asks qits-projects-goservice</b> (qits-2714): the retirement run's removal
  * tickets ({@link ProjectsTickets}).
  *
  * <ul>
@@ -29,12 +29,12 @@ import org.junit.jupiter.api.Test;
  *       maintenance ticket in detail} (qits-2723).
  * </ul>
  *
- * <p>The pact is {@code pacts/qits-toggles-service_qits-projects-service.json}; {@code
+ * <p>The pact is {@code pacts/qits-toggles-service_qits-projects-goservice.json}; {@code
  * -Dgolden.update=true} rewrites it.
  */
 class ProjectsPactTest {
 
-  static final GoldenMasters PROJECTS = GoldenMasters.of("qits-projects-service", "qits-projects");
+  static final GoldenMasters PROJECTS = GoldenMasters.of("qits-projects-goservice", "qits-projects");
 
   static final GoldenInteraction TICKET_FILED =
       GoldenInteraction.of(MaintenancePactTest.RETIREMENT_RUN, "a project exists", "createWork")

@@ -24,7 +24,7 @@ userflows: qits-toggles
 # THE PACTS this service writes as a consumer, flat in `pacts/` (contracts/consumer/, qits-2714):
 #   qits-maintenance-service  the retirement run's read of the deployed consumers' pact interactions
 #                             on qits-toggles-service (MaintenancePactTest).
-#   qits-projects-service     the retirement run's removal tickets: a held ticket's status and the
+#   qits-projects-goservice   the retirement run's removal tickets: a held ticket's status and the
 #                             used-again comment (ProjectsPactTest). Filing and dropping are not
 #                             pacted until qits-projects records a MAINTENANCE create and a
 #                             DROPPED/OBSOLETE transition.
@@ -37,6 +37,6 @@ contracts:
     # What qits-ingress-core's gate asks qits-idp-service (qits-3260, IdpPactTest).
     qits-idp-service: { packages: [maven] }
     qits-maintenance-service: { packages: [maven] }
-    qits-projects-service: { packages: [maven] }
+    qits-projects-goservice: { packages: [maven] }
     # The certificate fetch of qits-certificates-client (qits-3258, CertificatesPactTest).
     qits-certificates-service: { packages: [maven] }

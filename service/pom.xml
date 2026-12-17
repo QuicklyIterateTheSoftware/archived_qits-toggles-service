@@ -138,7 +138,7 @@
             <scope>test</scope>
         </dependency>
         <dependency>
-            <!-- The consumer pacts on qits-maintenance-service and qits-projects-service, written
+            <!-- The consumer pacts on qits-maintenance-service and qits-projects-goservice, written
                  from their golden masters (contracts/consumer/, qits-2714). -->
             <groupId>${project.groupId}</groupId>
             <artifactId>qits-pact-consumer</artifactId>
@@ -156,7 +156,7 @@
         </dependency>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>qits-projects-golden-masters</artifactId>
+            <artifactId>qits-projects-goservice-golden-masters</artifactId>
             <scope>test</scope>
         </dependency>
         <dependency>

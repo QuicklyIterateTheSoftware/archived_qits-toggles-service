@@ -62,7 +62,7 @@
         <!-- The providers this service is a consumer of (qits-2714): their golden masters, which
              contracts/consumer/ writes this service's pacts from. -->
         <qits.maintenance-golden-masters.version>2026.1216.220434</qits.maintenance-golden-masters.version>
-        <qits.projects-golden-masters.version>2026.1216.140923</qits.projects-golden-masters.version>
+        <qits.projects-goservice-golden-masters.version>2026.1216.163203</qits.projects-goservice-golden-masters.version>
         <qits.maven.repository.url>https://registry.qits.wohlben.eu/artifacts/maven/maven</qits.maven.repository.url>
         <!-- Real PostgreSQL binaries as a maven dependency, spawned by the suite: a clone tests
              green with NO DOCKER, so no Testcontainers and no dev services. -->
@@ -128,8 +128,8 @@
             </dependency>
             <dependency>
                 <groupId>${project.groupId}</groupId>
-                <artifactId>qits-projects-golden-masters</artifactId>
-                <version>${qits.projects-golden-masters.version}</version>
+                <artifactId>qits-projects-goservice-golden-masters</artifactId>
+                <version>${qits.projects-goservice-golden-masters.version}</version>
             </dependency>
             <dependency>
                 <groupId>${project.groupId}</groupId>
