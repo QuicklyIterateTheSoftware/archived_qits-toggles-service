@@ -24,29 +24,4 @@ public class Declared {
               "Smoke toggle of qits-toggles itself: proves evaluation and, since no pact uses it,"
                   + " retirement live.")
           .defaultValue(false);
-
-  /**
-   * Cutover toggle for qits-system-goservice (qits-4040): when true, requests are served natively
-   * by the Go service; when false, requests proxy transparently to legacy Java qits-system.
-   */
-  @Produces
-  static final Toggle SYSTEM_GO =
-      Toggle.bool("system-go")
-          .description(
-              "Routes qits-system requests to qits-system-goservice instead of proxying to legacy"
-                  + " Java qits-system (qits-4040).")
-          .defaultValue(false);
-
-  /**
-   * Cutover toggle for qits-observability-goservice (qits-4041): when true, requests are served
-   * natively by the Go service; when false, requests proxy transparently to legacy Java
-   * qits-observability.
-   */
-  @Produces
-  static final Toggle OBSERVABILITY_GO =
-      Toggle.bool("observability-go")
-          .description(
-              "Routes qits-observability requests to qits-observability-goservice instead of"
-                  + " proxying to legacy Java qits-observability (qits-4041).")
-          .defaultValue(false);
 }

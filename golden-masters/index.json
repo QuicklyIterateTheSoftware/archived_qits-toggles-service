@@ -365,60 +365,6 @@
       ]
     },
     {
-      "name": "toggle observability-go is declared",
-      "slug": "toggle-observability-go-is-declared",
-      "params": {
-        "authorization": "Bearer contract-qits-consumer",
-        "slug": "observability-go"
-      },
-      "dependsOn": [],
-      "operations": [
-        {
-          "operationId": "getToggleBoolean",
-          "method": "GET",
-          "path": "/toggles/api/toggle/{slug}/boolean",
-          "headers": {
-            "Authorization": "{authorization}"
-          },
-          "status": 200,
-          "file": "toggle-observability-go-is-declared/getToggleBoolean.json",
-          "frozen": {
-            "ids": [],
-            "instants": [],
-            "strings": [],
-            "listFilteredTo": null
-          }
-        }
-      ]
-    },
-    {
-      "name": "toggle system-go is declared",
-      "slug": "toggle-system-go-is-declared",
-      "params": {
-        "authorization": "Bearer contract-qits-consumer",
-        "slug": "system-go"
-      },
-      "dependsOn": [],
-      "operations": [
-        {
-          "operationId": "getToggleBoolean",
-          "method": "GET",
-          "path": "/toggles/api/toggle/{slug}/boolean",
-          "headers": {
-            "Authorization": "{authorization}"
-          },
-          "status": 200,
-          "file": "toggle-system-go-is-declared/getToggleBoolean.json",
-          "frozen": {
-            "ids": [],
-            "instants": [],
-            "strings": [],
-            "listFilteredTo": null
-          }
-        }
-      ]
-    },
-    {
       "name": "toggle toggles-smoke is declared",
       "slug": "toggle-toggles-smoke-is-declared",
       "params": {

@@ -125,16 +125,6 @@ class ConsumerPactVerificationTest {
     return states.params(ProviderStates.TOGGLE_TOGGLES_SMOKE_IS_DECLARED);
   }
 
-  @State(ProviderStates.TOGGLE_SYSTEM_GO_IS_DECLARED)
-  Map<String, String> toggleSystemGoIsDeclared() {
-    return states.params(ProviderStates.TOGGLE_SYSTEM_GO_IS_DECLARED);
-  }
-
-  @State(ProviderStates.TOGGLE_OBSERVABILITY_GO_IS_DECLARED)
-  Map<String, String> toggleObservabilityGoIsDeclared() {
-    return states.params(ProviderStates.TOGGLE_OBSERVABILITY_GO_IS_DECLARED);
-  }
-
   @State(ProviderStates.A_TOGGLE_SLUG_IS_NOT_DECLARED)
   Map<String, String> aToggleSlugIsNotDeclared() {
     return states.params(ProviderStates.A_TOGGLE_SLUG_IS_NOT_DECLARED);
