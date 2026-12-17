@@ -18,6 +18,42 @@
     "removalTicket": null
   },
   {
+    "slug": "observability-go",
+    "type": "BOOLEAN",
+    "description": "Routes qits-observability requests to qits-observability-goservice instead of proxying to legacy Java qits-observability (qits-4041).",
+    "declaredDefault": false,
+    "firstDeclaredAt": "2026-01-01T00:00:00Z",
+    "version": 0,
+    "rules": [
+      {
+        "kind": "STATIC",
+        "value": false,
+        "userSubjects": null,
+        "afterInstant": null
+      }
+    ],
+    "lastUsedAt": null,
+    "removalTicket": null
+  },
+  {
+    "slug": "system-go",
+    "type": "BOOLEAN",
+    "description": "Routes qits-system requests to qits-system-goservice instead of proxying to legacy Java qits-system (qits-4040).",
+    "declaredDefault": false,
+    "firstDeclaredAt": "2026-01-01T00:00:00Z",
+    "version": 0,
+    "rules": [
+      {
+        "kind": "STATIC",
+        "value": false,
+        "userSubjects": null,
+        "afterInstant": null
+      }
+    ],
+    "lastUsedAt": null,
+    "removalTicket": null
+  },
+  {
     "slug": "toggles-smoke",
     "type": "BOOLEAN",
     "description": "Smoke toggle of qits-toggles itself: proves evaluation and, since no pact uses it, retirement live.",
