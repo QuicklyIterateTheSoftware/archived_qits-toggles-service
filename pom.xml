@@ -75,7 +75,7 @@
              that takes over the private edge's credential checks. Off until the deployer hands
              over the certificate (tls: wildcard), decided at run time. -->
         <qits.ingress-core.version>2026.1216.92249</qits.ingress-core.version>
-        <qits.idp-golden-masters.version>2026.1215.110042</qits.idp-golden-masters.version>
+        <qits.idp-golden-masters.version>2026.1218.200539</qits.idp-golden-masters.version>
         <!-- qits-certificates-client (qits-3258): the public certificate held in memory, fetched
              from qits-certificates and served per handshake, so a new one needs no restart. Test
              scope: qits-certificates' golden masters, which its consumer pact is built from. -->
