@@ -6,7 +6,7 @@
     <parent>
         <groupId>eu.wohlben.qits</groupId>
         <artifactId>qits-toggles</artifactId>
-        <version>2026.1220.171433</version>
+        <version>2026.1220.190016</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
     <!-- The domain: the toggles database, its own named datasource and its Flyway lineage
