@@ -80,6 +80,10 @@ public class ProviderStates {
    */
   public static final String TOGGLE_TOGGLES_SMOKE_IS_DECLARED = "toggle toggles-smoke is declared";
 
+  /** The evaluation's state for the qits-deployments Go cutover toggle (qits-4273). */
+  public static final String TOGGLE_DEPLOYMENTS_GO_ACTIVE_IS_DECLARED =
+      "toggle deployments-go-active is declared";
+
   /** The evaluation's refusal: a slug nothing declares, asked by a service's own client. */
   public static final String A_TOGGLE_SLUG_IS_NOT_DECLARED = "a toggle slug is not declared";
 
