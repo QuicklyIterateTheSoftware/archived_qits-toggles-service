@@ -365,33 +365,6 @@
       ]
     },
     {
-      "name": "toggle deployments-go-active is declared",
-      "slug": "toggle-deployments-go-active-is-declared",
-      "params": {
-        "authorization": "Bearer contract-qits-consumer",
-        "slug": "deployments-go-active"
-      },
-      "dependsOn": [],
-      "operations": [
-        {
-          "operationId": "getToggleBoolean",
-          "method": "GET",
-          "path": "/toggles/api/toggle/{slug}/boolean",
-          "headers": {
-            "Authorization": "{authorization}"
-          },
-          "status": 200,
-          "file": "toggle-deployments-go-active-is-declared/getToggleBoolean.json",
-          "frozen": {
-            "ids": [],
-            "instants": [],
-            "strings": [],
-            "listFilteredTo": null
-          }
-        }
-      ]
-    },
-    {
       "name": "toggle toggles-smoke is declared",
       "slug": "toggle-toggles-smoke-is-declared",
       "params": {

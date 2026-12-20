@@ -24,17 +24,4 @@ public class Declared {
               "Smoke toggle of qits-toggles itself: proves evaluation and, since no pact uses it,"
                   + " retirement live.")
           .defaultValue(false);
-
-  /**
-   * Master cutover toggle for migrating qits-deployments from Java to Go (epic qits-4273). False
-   * keeps qits-deployments-service active; true hands HTTP, worker, observer, and eventstream
-   * execution to qits-deployments-goservice.
-   */
-  @Produces
-  static final Toggle DEPLOYMENTS_GO_ACTIVE =
-      Toggle.bool("deployments-go-active")
-          .description(
-              "Master cutover toggle for migrating qits-deployments from Java to Go (qits-4273):"
-                  + " false keeps Java active, true activates Go.")
-          .defaultValue(false);
 }
