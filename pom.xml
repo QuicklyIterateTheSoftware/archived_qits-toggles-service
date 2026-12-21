@@ -21,7 +21,7 @@
          ranges: qits-maintenance bumps each one. -->
     <groupId>eu.wohlben.qits</groupId>
     <artifactId>qits-toggles</artifactId>
-    <version>2026.1221.163331</version>
+    <version>2026.1221.235946</version>
     <packaging>pom</packaging>
     <name>qits-toggles</name>
 
