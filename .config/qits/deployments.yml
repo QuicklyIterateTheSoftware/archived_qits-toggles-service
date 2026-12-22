@@ -5,9 +5,10 @@
 # its idp client all carry this name.
 application: qits-toggles
 
-# https://toggles.qits.<domain>/toggles: the API at /toggles/api (evaluation and configuration) and
-# health at /toggles/q.
-host: toggles
+# The Go service qits-toggles-goservice answers toggles.qits.<domain> now (qits-4661). This one stays
+# under another name until it is retired (qits-4662). Do not delete the line: the deployer would
+# derive `toggles` from the application's name. To go back, write `host: toggles` again.
+host: toggles-java
 routes: /toggles
 health_path: /toggles/q/health/ready
 
